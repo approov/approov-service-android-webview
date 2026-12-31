@@ -33,7 +33,8 @@ The supported flow is:
 
 1. add this repo to your app repo as a git submodule or sibling checkout
 2. include it in your Gradle settings as a project
-3. depend on it with `implementation(project(":approov-service-android-webview"))`
+3. add the repository `https://maven.approov.io`, which has the Approov packages that the library uses
+4. depend on it with `implementation(project(":approov-service-android-webview"))`
 
 Use the exact snippets in [docs/ADDING_FROM_GITHUB.md]
 

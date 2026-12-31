@@ -20,7 +20,12 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
-        mavenCentral()
+        mavenCentral { content { excludeGroupByRegex("io\\.approov(\\..+)?") } }
+        // io.approov packages come only from here
+        maven {
+            url = uri("https://maven.approov.io")
+            content { includeGroupByRegex("io\\.approov(\\..+)?") }
+        }
     }
 }
 

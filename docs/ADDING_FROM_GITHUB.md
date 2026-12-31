@@ -16,6 +16,8 @@ The library module is self-contained and does not require copying this repo's ve
 
 ## `settings.gradle.kts`
 
+The library uses `io.approov:service.okhttp` and the Approov SDK. They are in the Approov Maven repository, `https://maven.approov.io`, not on Maven Central. Add this repository to your project.
+
 ```kotlin
 pluginManagement {
     repositories {
@@ -30,6 +32,11 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        // the Approov packages are here, not on Maven Central
+        maven {
+            url = uri("https://maven.approov.io")
+            content { includeGroup("io.approov") }
+        }
     }
 }
 

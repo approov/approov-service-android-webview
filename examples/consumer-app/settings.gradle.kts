@@ -11,6 +11,11 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        // the Approov packages are here, not on Maven Central
+        maven {
+            url = uri("https://maven.approov.io")
+            content { includeGroup("io.approov") }
+        }
     }
 }
 
